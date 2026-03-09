@@ -1201,10 +1201,10 @@ var LiteGUI = {
 	//those useful HTML unicode codes that I never remeber but I always need
 	special_codes: {
 		close: "&#10005;",
-		navicon: "&#9776;",
+		navicon: '<img src="imgs/svgs/navicon.svg" width="16">',
 		refresh: "&#8634;",
 		gear: "&#9881;",
-		open_folder: "&#128194;",
+		open_folder: '<img src="imgs/svgs/openfolder.svg" width="16">',
 		download: "&#11123;",
 		tick: "&#10003;",
 		trash: "&#128465;"
@@ -3127,7 +3127,7 @@ LiteGUI.Console = Console;
 		var dynamic_section = null;
 		if(editable)
 		{
-			splitinfo = " - " + (Area.splitbar_size + 2) +"px"; //2 px margin ¿?
+			splitinfo = " - " + (Area.splitbar_size + 2) +"px"; //2 px margin ï¿½?
 			splitbar = document.createElement("div");
 			splitbar.className = "litesplitbar " + direction;
 			if(direction == "vertical")

@@ -10,11 +10,11 @@ var PlayModule = {
 	inplayer: false,
 
 	icons: {
-		play: "&#9658;",
-		stop: "&#8718;",
-		pause: "&#10074;&#10074;",
-		stoprecord: "&#8718;&#10004;",
-		eject: "&#9167;",
+		play: '<img src="imgs/svgs/play.svg">',
+		stop: '<img src="imgs/svgs/stop.svg">',
+		pause: '<img src="imgs/svgs/pause.svg">',
+		stoprecord: '<img src="imgs/svgs/stoprecord.svg">',
+		eject: '<img src="imgs/svgs/eject.svg">',
 		reload: "&#8635"
 	},
 

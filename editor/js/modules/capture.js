@@ -138,7 +138,7 @@ var Capture = {
 		}
 			
 		var container = this.videocapture_container = document.createElement("div");
-		container.innerHTML = "<div class='tool-button record'>&#9679;</div><span class='time'>0:00</span><img class='settings button' src='imgs/mini-cog.png'><span class='close button'>"+ LiteGUI.special_codes.close +"</span>";
+		container.innerHTML = "<div class='tool-button record'>&#9679;</div><span class='time'>0:00</span><img class='settings button' src='imgs/svgs/settings.svg'><span class='close button'>"+ LiteGUI.special_codes.close +"</span>";
 		container.className = 'record-tools';
 		document.body.appendChild(container);
 

@@ -26,7 +26,7 @@ InspectorWidget.prototype.init = function( options )
 	if(options.id)
 		this.root.id = options.id;
 
-	this.header = LiteGUI.createElement( "div", ".header", "<button class='litebutton prev icon' title='Previous'>&#10096;</button><span class='title'></span><button class='litebutton refresh icon' title='Refresh'>&#8635;</button><button class='litebutton lock icon' title='Lock'>&#128274;</button><button class='litebutton next icon' title='Next'>&#10097;</button>", { height: "26px" });
+	this.header = LiteGUI.createElement( "div", ".header", "<button class='litebutton prev icon' title='Previous'>&#10096;</button><span class='title'></span><button class='litebutton refresh icon' title='Refresh'>&#8635;</button><button class='litebutton lock icon' title='Lock'><img src='imgs/svgs/lock.svg'></button><button class='litebutton next icon' title='Next'>&#10097;</button>", { height: "26px" });
 	this.root.appendChild( this.header );
 	this.title = this.header.querySelector(".title");
 	this.header.querySelector(".prev").addEventListener("click", this.onPrevious.bind(this) );
@@ -745,7 +745,7 @@ InspectorWidget.prototype.inspectMaterial = function(material)
 		icon = "<span class='icon' style='width: 20px'><img src='" + EditorModule.icons_path + LS.Material.icon + "' class='icon'/></span>";
 
 	var title = "Material";
-	var buttons = "<span class='buttons'><img class='options_section' src='imgs/mini-cog.png'></span>";
+	var buttons = "<span class='buttons'><img class='options_section' src='imgs/svgs/settings.svg'></span>";
 	var section = this.inspector.addSection(icon + " " + title + buttons );
 
 	section.querySelector(".wsectiontitle").addEventListener("contextmenu", (function(e) { 
@@ -861,7 +861,7 @@ LiteGUI.Inspector.prototype.showComponent = function(component, inspector)
 	if(is_selected)
 		options.className = "selected";
 	var title = "<span class='title'>"+name+"</span>";
-	var buttons = " <span class='buttons'><img class='options_section' src='imgs/mini-cog.png'></span>";
+	var buttons = " <span class='buttons'><img class='options_section' src='imgs/svgs/settings.svg'></span>";
 
 	if(component.uid)
 		options.id = component.uid.substr(1);

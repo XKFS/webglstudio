@@ -13,7 +13,7 @@ EditorModule.showMaterialNodeInfo = function( node, inspector )
 	}
 	options.collapsed = node._material_collapsed;
 	var title = "Material";
-	var buttons = "<span class='buttons'><img class='options_section' src='imgs/mini-cog.png'></span>";
+	var buttons = "<span class='buttons'><img class='options_section' src='imgs/svgs/settings.svg'></span>";
 	var section = inspector.addSection(icon + " " + title + buttons, options);
 
 	section.querySelector(".wsectiontitle").addEventListener("contextmenu", (function(e) { 

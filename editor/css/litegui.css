@@ -511,9 +511,6 @@
 }
 
 .inspector .wcontent button {
-    background: -webkit-linear-gradient(#32302D, #4B4947) repeat scroll 0 0 transparent;
-    background: -moz-linear-gradient(#32302D, #4B4947) repeat scroll 0 0 transparent;
-    background: linear-gradient(#32302D, #4B4947) repeat scroll 0 0 transparent;
     border: 0 none;
     border-radius: 2px 2px 2px 2px;
     box-shadow: 0 1px 0 #5B5957 inset, 0 -1px 0 black, 0 1px 0 black, -1px 0 0 black, 1px 0 0 black, 0 1px 1px #111111;
@@ -1376,10 +1373,9 @@ a:hover {
 	top: 5px;
 	left: 5px;
 	min-width: 200px;
-	background-color: #444;
+	background-color: #212121;
 	box-shadow: 0 0 3px black;
 	padding: 4px;
-	border-bottom: 2px solid #AAF;
 	z-index: 10;
 }
 
@@ -1453,8 +1449,6 @@ a:hover {
 	min-width: 100px;
 	color: #AAF;
 	padding: 0;
-	box-shadow: 0 0 10px black !important;
-	background-color: #2E2E2E !important;
 }
 
 .litecontextmenu .litemenu-title img {
@@ -1469,17 +1463,13 @@ a:hover {
 }
 
 .litecontextmenu .litemenu-entry.submenu {
-	background-color: #2E2E2E !important;
+	background-color: #212121 !important;
 }
 
 button.litebutton {
-    background: -webkit-linear-gradient(#32302D, #4B4947) repeat scroll 0 0 transparent;
-    background: -moz-linear-gradient(#32302D, #4B4947) repeat scroll 0 0 transparent;
-    background: linear-gradient(#32302D, #4B4947) repeat scroll 0 0 transparent;
+	background-color: transparent;
     border: 0 none;
-    border-radius: 2px 2px 2px 2px;
-    box-shadow: 0 1px 0 #5B5957 inset, 0 -1px 0 black, 0 1px 0 black, -1px 0 0 black, 1px 0 0 black, 0 1px 1px #111111;
-    color: #CCC;
+	color: #CCC;
     display: inline-block;
     margin: 2px;
     padding: 2px;
@@ -1488,7 +1478,6 @@ button.litebutton {
 }
 
 button.litebutton.flat {
-	background: #32302D;
     box-shadow: 0 0 0 transparent;
 	border: 0;
 }
