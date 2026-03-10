@@ -1116,13 +1116,15 @@ CodingPadWidget.prototype.addMasterButtons = function()
 {
 	var inspector = this.top_widgets;
 
-	inspector.addButton(null,"3D", { width: 50, callback: function(){
+	inspector.addButton(null,"3D", { width: 80, callback: function(){
 		CodingModule.show3DWindow(); //toggle
 	}});
 
 	inspector.addButton(null,"Side", { width: 80, callback: function(){
 		CodingModule.showSidePanel();
 	}});
+	
+	CodingModule.show3DWindow();
 }
 
 /*

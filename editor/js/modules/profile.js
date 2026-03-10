@@ -115,7 +115,7 @@ var ProfileModule = {
 	{
 		if (this.user)
 		{
-			this.loginarea.innerHTML = "logged as <a href=''>"+this.user.username+"</a> <button class='litebutton btn'>Logout</button>";
+			this.loginarea.innerHTML = "<a href=''><img src='imgs/svgs/account.svg' style='width: 1.5em; vertical-align: middle;'/></a> <button class='litebutton btn'><img src='imgs/svgs/logout.svg' style='width: 1.5em;'/></button>";
 			this.loginarea.querySelector("a").addEventListener( "click", function(e){ 
 				ProfileModule.showAccountDialog();
 				e.preventDefault();	
@@ -127,7 +127,7 @@ var ProfileModule = {
 		}
 		else
 		{
-			this.loginarea.innerHTML = "not logged in <button class='litebutton btn'>Login</button>";
+			this.loginarea.innerHTML = "not logged in <button class='litebutton btn'><img src='imgs/svgs/login.svg' style='width: 1.5em;'/></button>";
 			this.loginarea.querySelector("button").addEventListener("click", function() {
 				ProfileModule.showLoginDialog();
 			});
