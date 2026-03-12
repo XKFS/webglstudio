@@ -56,13 +56,6 @@
 	background-color: black;
 }
 
-
-/* menubar */
-#mainmenubar > ul {
-	padding-top: 4px;
-	padding-left: 64px;
-}
-
 #mainmenubar > ul > li {
 	padding: 4px 20px;
 }
@@ -356,7 +349,7 @@ body.player #work-area, body.player #main-area  {
 }
 
 #canvas-buttons .tool-button.enabled {
-	background-color: #2f2faf;
+	background-color: #4d4dff;
 }
 
 #canvas-buttons .tool-button:hover {
@@ -545,7 +538,7 @@ textarea.code {
 	font-size: 1.7em;
 	text-align: left;
 	padding-left: 10px;
-	color: #4F7098;
+	color: #60a0e0;
 	overflow: hidden;
 	white-space: nowrap;
 }
@@ -566,9 +559,10 @@ textarea.code {
 	height: 12px;
 	background-color: #666;
 	display: inline-block;
-	margin-top: 2px;
+	margin: 0;
 	margin-right: 4px;
     transition: background-color 0.1s ease 0s;
+	vertical-align: middle;
     -moz-transition: background-color 0.1s ease 0s;
 }
 
@@ -723,6 +717,9 @@ textarea.code {
     background-color: transparent;
 }
 
+.widget {
+	vertical-align: middle;
+}
 
 .code-footer.error {
 	background-color: #621111 !important;

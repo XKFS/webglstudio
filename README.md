@@ -2,13 +2,9 @@
     <img src="https://raw.githubusercontent.com/jagenjo/webglstudio.js/master/press/images/logo.png" alt="WebGLStudio">
 </p>
 
-# WEBGLSTUDIO IS IN A MIGRATION PROCESS TO A NEW REPO. STAY TUNNED
+WebGLStudio is an open-source, browser-based 3D graphics suite. You can edit scenes and materials, design effects and shaders, code behaviours, and share your work - all within a browser using standard web technologies.
 
-# WebGLStudio.js
-
-WebGLStudio.js is an open-source, browser-based 3D graphics suite. You can edit scenes and materials, design effects and shaders, code behaviours, and share your work - all within a browser using standard web technologies.
-
-Some important WebGLStudio.js features:
+Some important WebGLStudio features:
 
  * A full 3D graphics engine ([LiteScene.js](https://github.com/jagenjo/litescene.js)) that supports multiple lights, shadowmaps, realtime reflections, custom materials, postFX, skinning, animation, and much more.
  * An easily extended, component-based system for controlling the rendering pipeline and interaction event hooks 
@@ -30,10 +26,23 @@ Features missing:
 Installing
 ----------
 
-To install WebGLStudio.js, copy the editor files to your server, then install [LiteFileSystem.js](https://github.com/jagenjo/litefilesystem.js) into a `fileserver/` folder within the `editor/` directory. 
-LiteFileSystem is a library that handles remote file storage. For more information, see the `/INSTALL.md` file and the [LiteFileSystem.js](https://github.com/jagenjo/litefilesystem.js) documentation.
+First you need to have xampp installed for easiest way to set up. Then go to phpmyadmin at  `http://localhost/phpmyadmin/`  (make sure to have Apache and MySQL in the xampp control panel started)and create a new db by clicking at new on left side in panel and the name of the db will be `webglstudio_db`.
+Then clone the repo:
 
-Feedback
---------
+```
+git clone https://github.com/XKFS/webglstudio.git
 
-Send all feedback to javi.agenjo@gmail.com
+```
+After that, go to the editor,
+```
+cd webglstudio/editor
+```
+Now run the php server
+
+```
+php -S localhost:8080
+```
+Login to admin:
+Username: `admin`
+Password: `admin`
+Now you are ready to go...

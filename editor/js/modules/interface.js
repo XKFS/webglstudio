@@ -24,7 +24,7 @@ var InterfaceModule = {
 
 	icons: {
 		refresh: '<img src="imgs/mini-icon-refresh.png">', //last slash removed to avoid problems comparing in addButtons
-		trash: '<img src="imgs/mini-icon-trash.png">'
+		trash: '<img src="imgs/svgs/trash.svg">'
 	},
 
 	init: function()

@@ -1200,9 +1200,9 @@ var LiteGUI = {
 
 	//those useful HTML unicode codes that I never remeber but I always need
 	special_codes: {
-		close: "&#10005;",
+		close: '<img src="imgs/svgs/close.svg" width="16">',
 		navicon: '<img src="imgs/svgs/navicon.svg" width="16">',
-		refresh: "&#8634;",
+		refresh: '<img src="imgs/svgs/refresh.svg" width="16">',
 		gear: "&#9881;",
 		open_folder: '<img src="imgs/svgs/openfolder.svg" width="16">',
 		download: "&#11123;",
@@ -2323,7 +2323,7 @@ function Slider(value, options)
 		var norm = (value - min) / range;
 		var percentage = (norm*100).toFixed(1) + "%";
 		var percentage2 = (norm*100+2).toFixed(1) + "%";
-		root.style.background = "linear-gradient(to right, #999 " + percentage + ", #FC0 "+percentage2+", #333 " + percentage2 + ")";
+		root.style.background = "linear-gradient(to right, #60a0e0 " + percentage + ", #FC0 "+percentage2+", #ffffff0f " + percentage2 + ")";
 
 		if(value != this.value)
 		{

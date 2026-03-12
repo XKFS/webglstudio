@@ -92,7 +92,7 @@ var SceneStorageModule = {
 		if(dialog)
 			return;
 
-		dialog = new LiteGUI.Dialog( { id: "dialog_new_scene", title:"New Scene", close: true, minimize: true, width: 420, height: 320, scroll: false, draggable: true});
+		dialog = new LiteGUI.Dialog( { id: "dialog_new_scene", title:"New Scene", close: true, minimize: true, width: 420, scroll: false, draggable: true});
 
 		var widgets = new LiteGUI.Inspector({ name_width: 160 });
 		dialog.add(widgets);

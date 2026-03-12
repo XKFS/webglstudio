@@ -27,7 +27,7 @@ var PlayModule = {
 	init: function()
 	{
 		LiteGUI.addCSS("\
-			#play-tools { position: fixed; top: 2px; right: 300px; font-size: 1.4em; padding-right: 3px; z-index: 10; } \
+			#play-tools { position: fixed; top: 0; right: 300px; font-size: 1.4em; padding-right: 3px; z-index: 10; } \
 			#play-tools button { padding: 0 0.5em; overflow: hidden; height: 1.25em; } \
 			#play-tools button.enabled { background: #AEE !important;} \
 			#restore-button { background: #944 !important;} \
