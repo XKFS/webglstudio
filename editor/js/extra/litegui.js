@@ -8042,7 +8042,7 @@ Inspector.prototype.addStringButton = function( name, value, options)
 		else
 		{
 			input.style.background = "transparent url('"+img+"') no-repeat left 4px center";
-			input.style.paddingLeft = "1.7em";
+			input.style.paddingLeft = "2.25em";
 		}
 	}
 	if(options.icon)

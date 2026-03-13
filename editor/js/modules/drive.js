@@ -2976,7 +2976,7 @@ LiteGUI.Inspector.prototype.addFolder = function( name,value, options )
 		}, null, w.getValue() );
 	}
 
-	options.icon = "imgs/mini-icon-folder.png";
+	options.icon = "imgs//svgs/folder.svg";
 
 	w = this.addStringButton( name, value, options );
 	w.querySelector('input').classList.add("fixed_size");

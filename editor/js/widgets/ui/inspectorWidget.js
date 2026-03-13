@@ -26,7 +26,7 @@ InspectorWidget.prototype.init = function( options )
 	if(options.id)
 		this.root.id = options.id;
 
-	this.header = LiteGUI.createElement( "div", ".header", "<button class='litebutton prev icon' title='Previous'>&#10096;</button><span class='title'></span><button class='litebutton refresh icon' title='Refresh'>&#8635;</button><button class='litebutton lock icon' title='Lock'><img src='imgs/svgs/lock.svg'></button><button class='litebutton next icon' title='Next'>&#10097;</button>", { height: "26px" });
+	this.header = LiteGUI.createElement( "div", ".header", "<button class='litebutton prev icon' title='Previous'><img src='imgs/svgs/arrowleft.svg'></button><span class='title'></span><button class='litebutton refresh icon' title='Refresh'><img src='imgs/svgs/refresh.svg'></button><button class='litebutton lock icon' title='Lock'><img src='imgs/svgs/lock.svg'></button><button class='litebutton next icon' title='Next'><img src='imgs/svgs/arrowright.svg'></button>", { height: "26px" });
 	this.root.appendChild( this.header );
 	this.title = this.header.querySelector(".title");
 	this.header.querySelector(".prev").addEventListener("click", this.onPrevious.bind(this) );
@@ -357,7 +357,7 @@ InspectorWidget.prototype.inspectScene = function( scene )
 		inspector.addString("Author", scene.extra.author || "", { name_width: 120, callback: function(v) { scene.extra.author = v; }});
 		inspector.addSeparator();
 		if( window.PlayModule )
-		inspector.addStringButton("Test URL", scene.extra.test_url || "", { name_width: 120, button: "&#9658;", callback: function(v) { scene.extra.test_url = v; }, callback_button: function(){
+		inspector.addStringButton("Test URL", scene.extra.test_url || "", { name_width: 120, button: '<img src="imgs/svgs/arrowright.svg"/>', callback: function(v) { scene.extra.test_url = v; }, callback_button: function(){
 			PlayModule.launch();
 		}});
 		inspector.addSeparator();

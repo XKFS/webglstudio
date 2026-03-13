@@ -6,7 +6,7 @@
 .inspector {
 	/* margin-top: 10px; */
 	/*margin-bottom: 20px;*/
-	color: #aaa;
+	color: #cfcfcf;
 	/*
 	user-select: none;
 	-moz-user-select: none;
@@ -58,6 +58,8 @@
 
 .inspector:not(.one_line) .widget.even {
 	background-color: rgba(40,40,40,0.5);
+	display: flex;
+	align-items: center;
 }
 
 

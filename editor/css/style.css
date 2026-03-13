@@ -497,7 +497,6 @@ textarea.code {
 .inspector_widget .header {
 	width: 100%;
 	overflow: hidden;
-	background-color: #26292E;
 }
 
 .inspector_widget .header button {
@@ -535,12 +534,13 @@ textarea.code {
 	width: calc( 100% - 120px );
 	height: 100%;
 	margin: 0;
-	font-size: 1.7em;
+	font-size: 1.25em;
 	text-align: left;
 	padding-left: 10px;
 	color: #60a0e0;
 	overflow: hidden;
 	white-space: nowrap;
+	align-content: space-evenly;
 }
 
 
