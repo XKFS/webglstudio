@@ -21,8 +21,6 @@
 	white-space: nowrap;
 	display: flex;
 	align-items: center;
-	justify-content: space-between;
-	gap: 1em;
 	background-color: #2f2f2f; 
 }
 
@@ -1532,6 +1530,7 @@ button.litebutton.close-button {
 	border-bottom: 0;
 	height: 100%;
 	display: inline-block;
+	background-color: #1f1f1f;
 }
 
 .litetabs li.wtab {
